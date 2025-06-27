@@ -1,5 +1,5 @@
 import Navigation from ".././Navigation";
-import Social from "../Social";
+import Social from ".././Social";
 
 import './index.css'
 

@@ -1,6 +1,6 @@
 import './index.css'
 
-const social = () => {
+const Social = () => {
   const socialLinks = [
     {
       name: "Facebook",
@@ -133,4 +133,4 @@ const social = () => {
   );
 };
 
-export default social;
+export default Social;
