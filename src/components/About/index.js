@@ -1,5 +1,5 @@
 import Navigation from ".././Navigation";
-import social from ".././social";
+import Social from ".././Social";
 
 import './index.css'
 const About = () => {
@@ -10,7 +10,7 @@ const About = () => {
 
       <main className="content">
         <div className="social">
-            <social />
+            <Social />
         </div>
           <div className="text">
             <h1>This is it. ;)</h1>
